@@ -7,6 +7,10 @@ Desarrolladora de software junior en formación, ubicada en Medellín, Colombia.
 - 🌐 Inglés B2
 - 🧰 HTML · CSS · JavaScript
 
+## Experiencia profesional
+
+7 meses de experiencia en Auteco (14 de mayo–23 de noviembre de 2026). Por confidencialidad, no comparto detalles de proyectos ni información interna.
+
 ## Proyecto destacado
 
 ### [ATENEA · prototipo web académico](https://github.com/marinpalaciipaulina-sys/atenea-academic-web-demo)
@@ -27,6 +31,10 @@ Junior software developer in training based in Medellín, Colombia. I enjoy buil
 - 📚 Completed first-semester coursework in Software Development Technology · Pascual Bravo
 - 🌐 English B2
 - 🧰 HTML · CSS · JavaScript
+
+## Professional experience
+
+7 months of experience at Auteco (May 14–November 23, 2026). Due to confidentiality, I do not share project details or internal information.
 
 ## Featured project
 
