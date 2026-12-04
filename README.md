@@ -1,47 +1,61 @@
-# Hola, soy Paulina Marín 👋
+# Hola, soy Paulina Marín Palacio 👋
 
-Desarrolladora de software junior en formación, ubicada en Medellín, Colombia. Me interesa crear experiencias web claras, accesibles y adaptables.
+Desarrolladora Full Stack Junior en Medellín, Colombia, con experiencia en desarrollo web, interfaces React/Next.js, APIs REST, QA y documentación técnica. Me interesa crear soluciones claras y colaborar de cerca con equipos técnicos y funcionales.
 
-- 🎓 Formación técnica en desarrollo de software · SENA
-- 📚 Primer semestre cursado en Tecnología en Desarrollo de Software · Pascual Bravo
-- 🌐 Inglés B2
-- 🧰 HTML · CSS · JavaScript
+## Enfoque
 
-## Experiencia profesional
+- **Frontend:** React.js, Next.js, JavaScript, HTML5 y CSS3
+- **Backend:** Java, Spring Framework, Node.js, Python y APIs REST
+- **Datos y calidad:** SQL, MySQL, BigQuery, QA, depuración y análisis de logs
+- **Herramientas:** Git e IntelliJ IDEA
 
-7 meses de experiencia en Auteco (14 de mayo–23 de noviembre de 2026). Por confidencialidad, no comparto detalles de proyectos ni información interna.
+## Experiencia
+
+**Desarrolladora Full Stack Junior · Auteco**  
+14 de mayo–23 de noviembre de 2026 · Medellín, Colombia · 7 meses
 
 ## Proyecto destacado
 
 ### [ATENEA · prototipo web académico](https://github.com/marinpalaciipaulina-sys/atenea-academic-web-demo)
 
-Demo estática adaptable a móvil, construida con HTML semántico, CSS y JavaScript. El README explica su alcance y cómo ejecutarla localmente.
+Demo estática y adaptable a móvil, construida con HTML semántico, CSS y JavaScript. El proyecto se presenta con su alcance académico real: no tiene backend ni recopila información.
 
-## Qué estoy aprendiendo
+## Formación e idiomas
 
-Desarrollo web frontend y backend, buenas prácticas para estructurar proyectos y cómo documentar el alcance real de cada demo.
+- Técnica en Desarrollo de Software · SENA (2025)
+- Tecnología en Desarrollo de Software · Pascual Bravo; primer semestre cursado
+- Español nativo · Inglés B2 (declarado)
+
+Interesada en roles junior de desarrollo web Full Stack o Frontend, remotos desde Colombia o híbridos en Medellín.
 
 ---
 
-# Hi, I'm Paulina Marín 👋
+# Hi, I'm Paulina Marín Palacio 👋
 
-Junior software developer in training based in Medellín, Colombia. I enjoy building clear, accessible, responsive web experiences.
+Junior Full Stack Developer based in Medellín, Colombia, with experience in web development, React/Next.js interfaces, REST APIs, QA, and technical documentation. I enjoy building clear solutions and collaborating with technical and business teams.
 
-- 🎓 Technical training in software development · SENA
-- 📚 Completed first-semester coursework in Software Development Technology · Pascual Bravo
-- 🌐 English B2
-- 🧰 HTML · CSS · JavaScript
+## Focus
 
-## Professional experience
+- **Frontend:** React.js, Next.js, JavaScript, HTML5, and CSS3
+- **Backend:** Java, Spring Framework, Node.js, Python, and REST APIs
+- **Data & quality:** SQL, MySQL, BigQuery, QA, debugging, and log analysis
+- **Tools:** Git and IntelliJ IDEA
 
-7 months of experience at Auteco (May 14–November 23, 2026). Due to confidentiality, I do not share project details or internal information.
+## Experience
+
+**Junior Full Stack Developer · Auteco**  
+May 14–November 23, 2026 · Medellín, Colombia · 7 months
 
 ## Featured project
 
 ### [ATENEA · academic web prototype](https://github.com/marinpalaciipaulina-sys/atenea-academic-web-demo)
 
-A responsive static demo built with semantic HTML, CSS, and JavaScript. Its README describes the project scope and local setup.
+A responsive static demo built with semantic HTML, CSS, and JavaScript. It is presented with its real academic scope: no back end or data collection.
 
-## Currently learning
+## Education & languages
 
-Frontend and backend web development, project structure, and documenting the real scope of each demo.
+- Software Development technical training · SENA (2025)
+- Software Development Technology · Pascual Bravo; first semester completed
+- Spanish (native) · English B2 (self-reported)
+
+Open to junior Full Stack or Frontend roles, remote from Colombia or hybrid in Medellín.
